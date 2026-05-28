@@ -1,6 +1,6 @@
 # VRAMHound
 
-VRAMHound is a small Go CLI for GPU resource attribution in research labs. It answers which users and processes are occupying GPUs, how those processes are likely connected to tmux sessions, Jupyter kernels, SSH sessions, jobs, or containers, and whether an allocation looks active, idle, stale, orphaned, unknown, or probably unknown to the user.
+VRAMHound is a small Go CLI for GPU resource attribution in research labs. It answers which users and processes are occupying GPUs, how those processes are likely connected to tmux sessions, Jupyter kernels, SSH sessions, jobs, or containers, and whether an allocation looks active, idle, stale, orphaned, unknown, or probably unknown to the user. The main motivation behind this program is that in shared-resource lab settings operating on a first-come, first-serve basis, it is sometimes not clear when a GPU is occupied and when it will be freed. Thus, `vramhound` is lightweight-first and contains statistical modeling able to forecast when a resource will be free.
 
 VRAMHound does not require root, does not auto-kill processes, and does not require a central database or per-node agent.
 
