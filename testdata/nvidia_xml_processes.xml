@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<nvidia_smi_log>
+  <gpu id="00000000:01:00.0">
+    <uuid>GPU-aaaa</uuid>
+    <processes>
+      <process_info>
+        <gpu_instance_id>N/A</gpu_instance_id>
+        <compute_instance_id>N/A</compute_instance_id>
+        <pid>34567</pid>
+        <type>G</type>
+        <process_name>/usr/lib/xorg/Xorg</process_name>
+        <used_memory>117 MiB</used_memory>
+      </process_info>
+      <process_info>
+        <pid>12345</pid>
+        <type>C</type>
+        <process_name>python</process_name>
+        <used_memory>36600 MiB</used_memory>
+      </process_info>
+    </processes>
+  </gpu>
+</nvidia_smi_log>

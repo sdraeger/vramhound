@@ -1,0 +1,2 @@
+12345 1001 alice Sl 72000 0.2 1048576 ? python python train.py --secret-token hidden
+23456 2001 bob Rl 30 55.0 2048 pts/2 python python evaluate.py

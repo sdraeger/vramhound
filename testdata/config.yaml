@@ -1,0 +1,33 @@
+cluster:
+  name: test-lab
+privacy:
+  log_full_commands: false
+  retention_days: 14
+  tracked_users:
+    mode: deny
+    deny: [nobody]
+polling:
+  interval: 5s
+  timeout: 2s
+  max_parallel_nodes: 2
+web:
+  addr: 127.0.0.1:0
+nodes:
+  - name: local
+    transport: local
+probes:
+  nvidia_smi: true
+  amdgpu: true
+  apple_silicon: true
+  procfs: true
+  ps: true
+  tmux: true
+  jupyter: true
+  docker: false
+  slurm: false
+stale_detection:
+  min_vram_mib: 1024
+  min_age: 2h
+  low_cpu_percent: 1.0
+  low_gpu_util_percent: 5
+  unknown_usage_score_threshold: 0.7

@@ -1,0 +1,4 @@
+12345 1001 alice python python train.py
+23456 2001 bob python python evaluate.py
+2001 2000 bob tmux: client
+2000 1 bob tmux tmux new-session

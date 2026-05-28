@@ -1,0 +1,51 @@
+cluster:
+  name: example-lab
+
+privacy:
+  log_full_commands: false
+  retention_days: 30
+  tracked_users:
+    mode: allow_all
+    allow: []
+    deny: []
+  anonymize_in_reports: false
+
+polling:
+  interval: 30s
+  timeout: 10s
+  max_parallel_nodes: 16
+
+web:
+  addr: 127.0.0.1:8765
+
+nodes:
+  - name: local
+    transport: local
+  - name: a40-01
+    host: a40-01.example.edu
+    transport: ssh
+    user: simon
+    port: 22
+  - name: a40-02
+    host: a40-02.example.edu
+    transport: ssh
+    user: simon
+    jump_host: login.example.edu
+
+probes:
+  nvidia_smi: true
+  amdgpu: true
+  apple_silicon: true
+  procfs: true
+  ps: true
+  tmux: true
+  jupyter: true
+  docker: false
+  slurm: false
+
+stale_detection:
+  min_vram_mib: 1024
+  min_age: 2h
+  low_cpu_percent: 1.0
+  low_gpu_util_percent: 5
+  unknown_usage_score_threshold: 0.7
